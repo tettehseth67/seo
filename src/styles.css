@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* ⚡ TAILWIND V4 CUSTOM THEME CONFIGURATION CONFIG */
+@theme {
+    /* Branding Color Overrides */
+    --color-school-blue: #0f172a;
+    /* Deep Slate Blue */
+    --color-school-gold: #fbbf24;
+    /* Rich Academic Gold */
+    --color-school-accent: #38bdf8;
+    /* Soft Electric Blue */
+
+    /* Custom Utility Animation Track */
+    --animate-fade-in-slide: fade-in-slide 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+
+    /* Custom Animation Keyframes */
+    @keyframes fade-in-slide {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+}

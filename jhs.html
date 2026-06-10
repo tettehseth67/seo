@@ -4,93 +4,64 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Junior High School (JHS) Academic Program | Bright Horizon School</title>
+    <title>Junior High School Curriculum & JHS 1-3 | Bright Horizon</title>
     <meta name="description"
-        content="Discover our comprehensive Junior High School (JHS) curriculum. Preparing students for higher education with science labs, computer training, and core subjects.">
-    <link rel="stylesheet" href="styles.css">
-
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-V7EGPQVGG1"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-
-        gtag('config', 'G-V7EGPQVGG1');
-    </script>
+        content="Prepare your child for higher academic tracks with our robust junior high school curriculum (JHS 1-3). Review science labs and ICT course frameworks.">
 </head>
 
-<body>
+<body class="bg-gray-50 font-sans antialiased text-gray-800">
 
-    <header>
-        <div class="logo">Bright Horizon School</div>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="academics.html" class="active">Academics</a></li>
-                <li><a href="admissions.html">Admissions</a></li>
-            </ul>
-        </nav>
+    <header class="bg-blue-900 text-white sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="text-xl font-bold text-amber-400">Bright Horizon School</div>
+            <nav>
+                <ul class="flex space-x-6 font-semibold">
+                    <li><a href="index.html" class="hover:text-amber-400 transition">Home</a></li>
+                    <li><a href="primary.html" class="hover:text-amber-400 transition">Primary</a></li>
+                    <li><a href="nursery.html" class="hover:text-amber-400 transition">Nursery</a></li>
+                    <li><a href="jhs.html" class="text-amber-400">JHS</a></li>
+                    <li><a href="admissions.html" class="hover:text-amber-400 transition">Admissions</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <!-- Breadcrumb Navigation for Search Bots -->
-        <div class="breadcrumbs">
-            <a href="index.html">Home</a> &gt;
-            <a href="academics.html">Academics</a> &gt;
-            Junior High School
+    <main class="container mx-auto px-4 py-8">
+        <div class="text-sm text-gray-500 mb-6">
+            <a href="index.html" class="text-blue-900 hover:underline">Home</a> &gt; JHS Department
         </div>
 
-        <!-- Section Intro -->
-        <section class="hero jhs-hero">
-            <h1>Junior High School Department (JHS 1-3)</h1>
-            <p>Our JHS program builds strong academic foundations, critical thinking, and technical skills to prepare
-                students for secondary education transitions.</p>
+        <section class="mb-12 bg-white rounded-2xl p-6 md:p-10 border border-gray-200 shadow-sm">
+            <h1 class="text-2xl md:text-4xl font-extrabold text-blue-900 mb-4">Our Junior High School Curriculum</h1>
+            <p class="text-lg text-gray-600 leading-relaxed">The academic framework of our junior high school curriculum
+                builds strong academic foundations, critical thinking, and technical skills to prepare JHS 1-3 students
+                for secondary transitions.</p>
         </section>
 
-        <!-- Academic Core Layout -->
-        <section class="departments jhs-content">
-            <h2>Our Core Educational Pillars</h2>
-            <div class="grid-container">
-
-                <div class="card">
-                    <h3>Science & Technology</h3>
-                    <p>Hands-on practical experiments in our dedicated chemistry labs alongside foundational Information
-                        and Communications Technology (ICT) computer training blocks.</p>
-                </div>
-
-                <div class="card">
-                    <h3>Core Mathematics</h3>
-                    <p>Advanced algebraic expressions, geometry, and real-world statistical analysis designed to
-                        strengthen everyday computational logic and problem-solving skills.</p>
-                </div>
-
-                <div class="card">
-                    <h3>Languages & Arts</h3>
-                    <p>Comprehensive studies in English literature, grammar mechanics, creative writing paths, and
-                        native language training to foster advanced expression habits.</p>
-                </div>
-
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+            <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
+                <h3 class="text-lg font-bold text-blue-900 mb-2">Science & Tech</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">Hands-on practical experiments in our dedicated
+                    chemistry labs alongside modern ICT computer training blocks.</p>
             </div>
-        </section>
-
-        <!-- Closing Call to Action Section -->
-        <section class="cta-section">
-            <h2>Ready to join our Junior High program?</h2>
-            <p>Review current enrollment requirements, request admission forms, or view tuition structured fee
-                schedules.</p>
-            <div class="cta-button-group">
-                <a href="admissions.html" class="cta-button">View Admissions & Fees</a>
-                <a href="index.html" class="secondary-button">&larr; Back to Main School Home</a>
+            <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
+                <h3 class="text-lg font-bold text-blue-900 mb-2">Core Mathematics</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">Advanced algebraic expressions, geometry, and
+                    statistical analysis designed to strengthen everyday computational logic.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
+                <h3 class="text-lg font-bold text-blue-900 mb-2">Languages & Arts</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">Comprehensive studies in English literature, grammar
+                    mechanics, and native language training tracks.</p>
             </div>
         </section>
     </main>
 
-    <footer>
-        <p>&copy; 2026 Bright Horizon School. All rights reserved.</p>
+    <footer class="bg-gray-900 text-gray-400 text-center py-6 mt-12 border-t border-gray-800">
+        <p class="text-sm">&copy; 2026 Bright Horizon School. All rights reserved.</p>
     </footer>
 
+    <script type="module" src="/main.js"></script>
 </body>
 
 </html>

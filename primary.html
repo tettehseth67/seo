@@ -7,90 +7,62 @@
     <title>Primary School Education Curriculum | Bright Horizon School</title>
     <meta name="description"
         content="Explore our Primary School educational track for Classes 1 to 6. Discover how we build foundational excellence in English, Mathematics, and Creative Arts.">
-    <link rel="stylesheet" href="style.css">
-
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-V7EGPQVGG1"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-
-        gtag('config', 'G-V7EGPQVGG1');
-    </script>
 </head>
 
-<body>
+<body class="bg-gray-50 font-sans antialiased text-gray-800">
 
-    <header>
-        <div class="logo">Bright Horizon School</div>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="academics.html" class="active">Academics</a></li>
-                <li><a href="admissions.html">Admissions</a></li>
-            </ul>
-        </nav>
+    <header class="bg-blue-900 text-white sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="text-xl font-bold text-amber-400">Bright Horizon School</div>
+            <nav>
+                <ul class="flex space-x-6 font-semibold">
+                    <li><a href="index.html" class="hover:text-amber-400 transition">Home</a></li>
+                    <li><a href="primary.html" class="text-amber-400">Primary</a></li>
+                    <li><a href="nursery.html" class="hover:text-amber-400 transition">Nursery</a></li>
+                    <li><a href="jhs.html" class="hover:text-amber-400 transition">JHS</a></li>
+                    <li><a href="admissions.html" class="hover:text-amber-400 transition">Admissions</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <!-- Breadcrumb Navigation for Search Bots -->
-        <div class="breadcrumbs">
-            <a href="index.html">Home</a> &gt;
-            <a href="academics.html">Academics</a> &gt;
-            Primary School
+    <main class="container mx-auto px-4 py-8">
+        <div class="text-sm text-gray-500 mb-6">
+            <a href="index.html" class="text-blue-900 hover:underline">Home</a> &gt; Primary Department
         </div>
 
-        <!-- Section Intro -->
-        <section class="hero primary-hero">
-            <h1>Primary School Department (Class 1-6)</h1>
-            <p>Our primary curriculum focuses on developing core literacy, problem-solving skills, and creative thinking
-                for young learners as they grow.</p>
+        <section class="mb-12 bg-white rounded-2xl p-6 md:p-10 border border-gray-200 shadow-sm">
+            <h1 class="text-2xl md:text-4xl font-extrabold text-blue-900 mb-4">Foundational Primary School Education
+            </h1>
+            <p class="text-lg text-gray-600 leading-relaxed">Our comprehensive primary school education track focuses on
+                developing core literacy, problem-solving skills, and creative thinking for young learners as they grow
+                through classes 1 to 6.</p>
         </section>
 
-        <!-- Academic Core Layout -->
-        <section class="departments primary-content">
-            <h2>Our Core Educational Pillars</h2>
-            <div class="grid-container">
-
-                <div class="card">
-                    <h3>Foundational Literacy</h3>
-                    <p>Building confident communication tracks through systematic English grammar mechanics, reading
-                        comprehension, and creative writing blocks.</p>
-                </div>
-
-                <div class="card">
-                    <h3>Numerical Mastery</h3>
-                    <p>Developing practical mathematical logic, step-by-step arithmetic operations, and introductory
-                        problem-solving exercises.</p>
-                </div>
-
-                <div class="card">
-                    <h3>Arts & Sciences</h3>
-                    <p>Encouraging curious minds to explore the natural world through basic science observations,
-                        history storytelling, and hands-on creative craft arts.</p>
-                </div>
-
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+            <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
+                <h3 class="text-lg font-bold text-blue-900 mb-2">Foundational Literacy</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">Building confident communication tracks through English
+                    grammar mechanics and reading comprehension blocks.</p>
             </div>
-        </section>
-
-        <!-- Closing Call to Action Section -->
-        <section class="cta-section">
-            <h2>Ready to enroll your child in Primary School?</h2>
-            <p>Review current enrollment requirements, request admission forms, or view tuition structured fee
-                schedules.</p>
-            <div class="cta-button-group">
-                <a href="admissions.html" class="cta-button">View Admissions & Fees</a>
-                <a href="index.html" class="secondary-button">&larr; Back to Main School Home</a>
+            <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
+                <h3 class="text-lg font-bold text-blue-900 mb-2">Numerical Mastery</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">Developing practical mathematical logic, step-by-step
+                    arithmetic operations, and problem-solving exercises.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
+                <h3 class="text-lg font-bold text-blue-900 mb-2">Arts & Sciences</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">Encouraging curious minds to explore the natural world
+                    through science observations and creative craft arts.</p>
             </div>
         </section>
     </main>
 
-    <footer>
-        <p>&copy; 2026 Bright Horizon School. All rights reserved.</p>
+    <footer class="bg-gray-900 text-gray-400 text-center py-6 mt-12 border-t border-gray-800">
+        <p class="text-sm">&copy; 2026 Bright Horizon School. All rights reserved.</p>
     </footer>
 
+    <script type="module" src="/main.js"></script>
 </body>
 
 </html>
