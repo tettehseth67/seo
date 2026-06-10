@@ -4,25 +4,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>School Admissions & Tuition Fees | Bright Horizon School</title>
+    <meta name="description"
+        content="View school admission requirements, structured term tuition fees, and request enrollment information for Nursery, Primary, and JHS departments.">
+    <link rel="stylesheet" href="style.css">
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-V7EGPQVGG1"></script>
+    <!-- Google tag (gtag.js) - Keep your identical Analytics script here -->
+    <script async src="https://googletagmanager.com"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
-
-        gtag('config', 'G-V7EGPQVGG1');
+        gtag('config', 'G-XXXXXX');
     </script>
 </head>
 
 <body>
-    <!-- Header & Navigation Hub -->
+
     <header>
         <div class="logo">Bright Horizon School</div>
-
-        <!-- The Hamburger Menu Controls -->
         <input type="checkbox" id="menu-toggle" class="menu-toggle">
         <label for="menu-toggle" class="hamburger-label">
             <span></span>
@@ -34,10 +34,115 @@
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About Us</a></li>
                 <li><a href="academics.html">Academics</a></li>
-                <li><a href="admissions.html">Admissions</a></li>
+                <li><a href="admissions.html" class="active">Admissions</a></li>
             </ul>
         </nav>
     </header>
+
+    <main>
+        <div class="breadcrumbs">
+            <a href="index.html">Home</a> &gt; Admissions
+        </div>
+
+        <section class="hero admissions-hero">
+            <h1>School Enrollment & Admissions</h1>
+            <p>Review our transparent structured tuition fees below and submit an inquiry form to secure your child's
+                placement for the upcoming academic term.</p>
+        </section>
+
+        <!-- Structured Tuition Fees Table Panel (SEO Best Practice for Tables) -->
+        <section class="fees-section">
+            <h2>Term Tuition Fees Schedule</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Department</th>
+                            <th>Age / Class Level</th>
+                            <th>Term Tuition Fee</th>
+                            <th>Activity / Lab Fee</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Nursery</strong></td>
+                            <td>Ages 1 - 3 Years</td>
+                            <td>$400</td>
+                            <td>$50</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Primary</strong></td>
+                            <td>Classes 1 - 6</td>
+                            <td>$550</td>
+                            <td>$75</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Junior High (JHS)</strong></td>
+                            <td>Forms 1 - 3</td>
+                            <td>$700</td>
+                            <td>$120</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Semantic Admissions Contact Form -->
+        <section class="form-section">
+            <h2>Enrollment Inquiry Form</h2>
+            <p>Fill out the fields below, and our admissions administrative registrar officer will contact you within 24
+                business hours.</p>
+
+            <form action="https://formspree.io" method="POST" class="admissions-form">
+
+                <div class="form-group">
+                    <label for="parent-name">Parent / Guardian Full Name:</label>
+                    <input type="text" id="parent-name" name="parent_name" required placeholder="e.g., Jane Doe">
+                </div>
+
+                <div class="form-group">
+                    <label for="parent-email">Email Address:</label>
+                    <input type="email" id="parent-email" name="parent_email" required
+                        placeholder="e.g., jane.doe@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="parent-phone">Phone Number:</label>
+                    <input type="tel" id="parent-phone" name="parent_phone" required
+                        placeholder="e.g., +1 (555) 000-0000">
+                </div>
+
+                <div class="form-group">
+                    <label for="student-name">Child's Full Name:</label>
+                    <input type="text" id="student-name" name="student_name" required placeholder="e.g., John Doe">
+                </div>
+
+                <div class="form-group">
+                    <label for="target-dept">Target Department Level:</label>
+                    <select id="target-dept" name="target_department" required>
+                        <option value="" disabled selected>Select a department...</option>
+                        <option value="nursery">Nursery School (Ages 1-3)</option>
+                        <option value="primary">Primary School (Classes 1-6)</option>
+                        <option value="jhs">Junior High School (JHS 1-3)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Additional Questions or Special Notes (Optional):</label>
+                    <textarea id="message" name="custom_message" rows="5"
+                        placeholder="Tell us about your child's academic background or scheduling queries..."></textarea>
+                </div>
+
+                <!-- Submit Button configured as an actionable touch target -->
+                <button type="submit" class="submit-btn">Submit Application Request</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Bright Horizon School. All rights reserved.</p>
+    </footer>
+
 </body>
 
 </html>

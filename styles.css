@@ -220,6 +220,128 @@ nav ul li a.active {
     padding-top: 10px;
 }
 
+/* --- Admissions Sub-Page Specific Styles --- */
+
+.admissions-hero {
+    text-align: left;
+    padding: 30px 5%;
+}
+
+/* Table Style Guidelines */
+.fees-section,
+.form-section {
+    padding: 40px 5%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.fees-section h2,
+.form-section h2 {
+    color: #1a365d;
+    margin-bottom: 15px;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    /* Adds a responsive swipe scrollbar if view screen gets tiny */
+    margin-top: 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 1rem;
+}
+
+th,
+td {
+    padding: 15px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    background-color: #1a365d;
+    color: white;
+    font-weight: 600;
+}
+
+tr:hover {
+    background-color: #f7fafc;
+}
+
+/* Clean Form Component Styling */
+.form-section p {
+    color: #4a5568;
+    margin-bottom: 25px;
+}
+
+.admissions-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #2d3748;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e0;
+    border-radius: 5px;
+    font-size: 1rem;
+    color: #2d3748;
+    background-color: #fff;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #1a365d;
+    box-shadow: 0 0 0 3px rgba(26, 54, 93, 0.1);
+}
+
+.submit-btn {
+    background-color: #f6ad55;
+    color: #1a365d;
+    font-size: 1.1rem;
+    font-weight: bold;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+    background-color: #ed8936;
+}
+
+/* Small adjustments inside the global media query for forms */
+@media (max-width: 768px) {
+
+    th,
+    td {
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+}
+
 /* Hide the mobile menu checkbox toggle and label on desktop */
 .menu-toggle,
 .hamburger-label {
