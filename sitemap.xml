@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://sitemaps.org">
+
+    <!-- 1. The Home Page -->
+    <url>
+        <loc>http://localhost:3000/index.html</loc>
+        <lastmod>2026-06-09</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.00</priority>
+    </url>
+
+    <!-- 2. The Nursery Department Sub-Page -->
+    <url>
+        <loc>http://localhost:3000/nursery.html</loc>
+        <lastmod>2026-06-09</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+    </url>
+
+    <!-- 3. The JHS Department Sub-Page -->
+    <url>
+        <loc>http://localhost:3000/jhs.html</loc>
+        <lastmod>2026-06-09</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+    </url>
+
+        <!-- 4. The Primary School Sub-Page -->
+    <url>
+        <loc>https://localhost:3000/primary.html</loc>
+        <lastmod>2026-06-09</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+    </url>
+
+
+</urlset>

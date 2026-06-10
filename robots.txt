@@ -1,0 +1,13 @@
+# Step 1: Tell ALL search engine bots these rules apply to them
+User-agent: *
+
+# Step 2: Prevent bots from scanning your private administration folders
+Disallow: /admin/
+Disallow: /bursar-records/
+Disallow: /student-grades-internal/
+
+# Step 3: Explicitly allow bots to scan your public content (Optional but good practice)
+Allow: /
+
+# Step 4: Provide a direct link to your sitemap so bots find your pages instantly
+Sitemap: https://localhost:3000/
