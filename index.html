@@ -25,8 +25,22 @@
         function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
 
-        gtag('config', 'G-V7EGPQVGG1');
+        gtag('config', 'G-XXXXXX'); // Replace with your real ID
+
+        // ⚡ CUSTOM CLICK TRACKING CODE
+        document.addEventListener("DOMContentLoaded", function () {
+            var enrollButton = document.getElementById("enroll-btn");
+            if (enrollButton) {
+                enrollButton.addEventListener("click", function () {
+                    gtag('event', 'enrollment_click', {
+                        'event_category': 'Engagement',
+                        'event_label': 'Hero CTA Button'
+                    });
+                });
+            }
+        });
     </script>
+
 </head>
 
 <body>
@@ -62,7 +76,7 @@
             <h1>Quality Nursery, Primary, and JHS Education</h1>
             <p>Nurturing future leaders through academic excellence, moral discipline, and creative sports activities.
             </p>
-            <a href="admissions.html" class="cta-button">Enroll Your Child Today</a>
+            <a href="admissions.html" id="enroll-btn" class="cta-button">Enroll Your Child Today</a>
         </section>
 
         <!-- Department Silos (Week 1 Sitemap Practice) -->
